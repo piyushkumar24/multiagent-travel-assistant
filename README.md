@@ -4,14 +4,15 @@
 ![LangGraph](https://img.shields.io/badge/LangGraph-StateGraph-orange.svg)
 ![OpenAI](https://img.shields.io/badge/OpenAI-GPT--3.5-green.svg)
 ![Streamlit](https://img.shields.io/badge/Streamlit-UI-red.svg)
-![License](https://img.shields.io/badge/License-MIT-purple.svg)
 
 > A production-ready **Stage 2 Multi-Agent Application** leveraging Python, LangGraph, LangChain, OpenAI GPT-3.5, and Streamlit to revolutionize travel planning.
 
 ---
 
 ## 🎥 Demo Video
-Check out the system in action: [**Watch Demo Video**](https://drive.google.com/file/d/1Q5Uk8IlwlN0eyy8EV4g2Nf689N6AEmsF/view?usp=sharing)
+Click the image below to watch the system in action!
+
+[![Demo Video](https://drive.google.com/thumbnail?id=1Q5Uk8IlwlN0eyy8EV4g2Nf689N6AEmsF&sz=w1000)](https://drive.google.com/file/d/1Q5Uk8IlwlN0eyy8EV4g2Nf689N6AEmsF/view?usp=sharing)
 
 ---
 
@@ -148,9 +149,6 @@ Contributions are always welcome! Feel free to open an issue or submit a pull re
 3. Commit your changes (`git commit -m 'Add some AmazingFeature'`).
 4. Push to the branch (`git push origin feature/AmazingFeature`).
 5. Open a Pull Request.
-
-## 📝 License
-Distributed under the MIT License. See `LICENSE` for more information.
 
 ---
 *If you find this project interesting, please consider giving it a ⭐️!*
