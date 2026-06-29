@@ -11,9 +11,9 @@ load_dotenv()
 
 
 class Config:
-    # --- Google Gemini ---
-    GOOGLE_API_KEY: str = os.getenv("GOOGLE_API_KEY", "")
-    GEMINI_MODEL: str = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+    # --- OpenAI ---
+    OPENAI_API_KEY: str = os.getenv("OPENAI_API_KEY", "")
+    OPENAI_MODEL: str = os.getenv("OPENAI_MODEL", "gpt-3.5-turbo")
 
     # --- LangSmith ---
     LANGCHAIN_TRACING_V2: str = os.getenv("LANGCHAIN_TRACING_V2", "true")
@@ -40,8 +40,8 @@ class Config:
     @classmethod
     def validate(cls) -> None:
         missing = []
-        if not cls.GOOGLE_API_KEY:
-            missing.append("GOOGLE_API_KEY")
+        if not cls.OPENAI_API_KEY:
+            missing.append("OPENAI_API_KEY")
         if not cls.OPENWEATHER_API_KEY:
             missing.append("OPENWEATHER_API_KEY")
         if not cls.RAPIDAPI_KEY:
